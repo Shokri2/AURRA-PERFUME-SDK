@@ -2,6 +2,8 @@
 
 A multi-page website for a men's perfume brand, with a product collection, a details page for each fragrance, a services page and an about and contact page.
 
+![Aurra Perfume home page](docs/aurra-home.avif)
+
 ### 🔗 [Live demo](https://shokri2.github.io/AURRA-PERFUME-SDK/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
